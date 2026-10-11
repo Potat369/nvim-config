@@ -4,6 +4,7 @@ return {
 		event = { "BufReadPre", "BufNewFile" },
 		opts = {
 			servers = {
+				jdtls = {},
 				rust_analyzer = {},
 				gopls = {},
 				nil_ls = {},

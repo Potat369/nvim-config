@@ -11,17 +11,6 @@ vim.api.nvim_create_autocmd("VimResized", {
 	end,
 })
 
-vim.api.nvim_create_autocmd("BufEnter", {
-	callback = function(ctx)
-		if vim.bo[ctx.buf].buftype == "help" then
-			local win = vim.api.nvim_get_current_win()
-			vim.api.nvim_win_set_config(win, {
-				vertical = true,
-			})
-		end
-	end,
-})
-
 vim.api.nvim_create_autocmd({ "BufWritePre" }, {
 	callback = function(event)
 		if event.match:match("^%w%w+:[\\/][\\/]") then
