@@ -17,11 +17,11 @@ return {
 				c3_lsp = {
 					cmd = { "c3-lsp" },
 				},
-				lua_ls = {
+				emmylua_ls = {
 					settings = {
-						Lua = {
+						emmylua = {
 							workspace = {
-								library = vim.api.nvim_list_runtime_paths(),
+								library = { vim.env.VIMRUNTIME },
 							},
 						},
 					},

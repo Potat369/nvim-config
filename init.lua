@@ -1,4 +1,4 @@
 require("keymap")
 require("autocmds")
 require("options")
-require("Lazy")
+require("plugin_manager")

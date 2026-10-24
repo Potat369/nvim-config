@@ -1,3 +1,7 @@
+local function fmt()
+	return vim.fn.line(".") .. ":" .. vim.fn.charcol(".")
+end
+
 return {
 	"nvim-lualine/lualine.nvim",
 	opts = {
@@ -8,7 +12,6 @@ return {
 			},
 			section_separators = "",
 		},
-
 		sections = {
 			lualine_a = {
 				{
@@ -19,22 +22,15 @@ return {
 				},
 			},
 			lualine_b = {
-				{
-					"branch",
-					icon = "",
-				},
+				{ "branch", icon = "" },
 				"diff",
 				"diagnostics",
 			},
 			lualine_x = { "filetype" },
-			lualine_z = {
-				{
-					"location",
-					fmt = function()
-						return vim.fn.line(".") .. ":" .. vim.fn.charcol(".")
-					end,
-				},
-			},
+			lualine_z = { { "location", fmt = fmt } },
+		},
+		inactive_sections = {
+			lualine_x = { { "location", fmt = fmt } },
 		},
 	},
 }
