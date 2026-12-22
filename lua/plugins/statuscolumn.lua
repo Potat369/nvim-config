@@ -9,8 +9,7 @@ return {
 
 		return {
 			relculright = true,
-			bt_ignore = { "help", "nofile", "terminal" },
-			ft_ignore = { "checkhealth" },
+			bt_ignore = { "help", "terminal" },
 			segments = {
 				{
 					sign = {

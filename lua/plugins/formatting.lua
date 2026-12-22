@@ -1,6 +1,16 @@
 return {
 	"stevearc/conform.nvim",
 	event = "BufWritePre",
+	keys = {
+		{
+			"<leader>af",
+			function()
+				require("conform").format({ async = true })
+			end,
+			desc = "Manual Format",
+			mode = { "n" },
+		},
+	},
 	opts = {
 		formatters_by_ft = {
 			typst = { "typstyle" },

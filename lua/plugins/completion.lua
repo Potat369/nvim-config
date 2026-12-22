@@ -4,11 +4,7 @@ return {
 	event = { "InsertEnter", "CmdLineEnter" },
 	opts = {
 		completion = {
-			accept = {
-				auto_brackets = {
-					enabled = false,
-				},
-			},
+			accept = { auto_brackets = { enabled = false } },
 		},
 		signature = { enabled = true },
 		snippets = { preset = "luasnip" },
@@ -22,10 +18,6 @@ return {
 				},
 			},
 		},
-		fuzzy = {
-			prebuilt_binaries = {
-				force_version = "v1.9.1",
-			},
-		},
+		fuzzy = { implementation = "prefer_rust_with_warning" },
 	},
 }

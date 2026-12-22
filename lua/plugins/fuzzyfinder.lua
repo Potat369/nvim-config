@@ -60,7 +60,6 @@ return {
 				end,
 				desc = "Grep files in cwd",
 			},
-
 			{
 				"<leader>fh",
 				function()
@@ -72,7 +71,7 @@ return {
 		opts = {
 			defaults = {
 				file_ignore_patterns = {
-					"**.git/*",
+					"**\\.git/*",
 					"**\\.gradle/*",
 					"**target/*",
 				},

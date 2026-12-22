@@ -1,5 +1,13 @@
 return {
 	{
+		"nvim-treesitter/nvim-treesitter-context",
+		opts = {
+			multiwindow = true,
+			max_lines = 1,
+			multiline_threshold = 1,
+		},
+	},
+	{
 		"nvim-treesitter/nvim-treesitter",
 		branch = "main",
 		build = ":TSUpdate",
